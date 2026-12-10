@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { siteInfo } from "@/lib/nav";
 import PageHero from "@/components/PageHero";
 import ConsultationForm from "@/components/ConsultationForm";
 
@@ -22,7 +23,7 @@ export default function ContactPage() {
               <div className="card" style={{ marginBottom: 24 }}>
                 <h3>연락처</h3>
                 <ul>
-                  <li>주소: 7342 Orangethorpe Ave, #B-109, Buena Park, CA 90621</li>
+                  <li>주소: {siteInfo.ko.address}</li>
                   <li>
                     대표전화: <a href="tel:+16572390226">(657) 239-0226</a>
                   </li>
@@ -49,7 +50,7 @@ export default function ContactPage() {
                 title="KSLC 위치 지도"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=7342+Orangethorpe+Ave,+%23B-109,+Buena+Park,+CA+90621&output=embed"
+                src={siteInfo.ko.mapEmbed}
               />
               <div className="form-card" style={{ marginTop: 30 }}>
                 <h3 style={{ color: "var(--navy)", marginTop: 0 }}>일반 문의</h3>

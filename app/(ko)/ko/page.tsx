@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { siteInfo } from "@/lib/nav";
 
 const audiences = [
   { title: "언어장벽을 느끼시는 분", desc: "영어로 된 서류와 전화 상담이 부담스러운 한인 시니어를 한국어로 안내합니다." },
@@ -306,13 +307,13 @@ export default function HomePage() {
               </a>
               <a
                 className="address-link"
-                href="https://www.google.com/maps/search/?api=1&query=7342+Orangethorpe+Ave+%23B-109+Buena+Park+CA+90621"
+                href={siteInfo.ko.mapQuery}
                 target="_blank"
                 rel="noreferrer"
               >
-                7342 Orangethorpe Ave, #B-109
+                {siteInfo.ko.officeStreet}
                 <br />
-                Buena Park, CA 90621
+                {siteInfo.ko.officeLocality}
               </a>
             </div>
           </div>

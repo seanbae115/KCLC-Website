@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { siteInfo } from "@/lib/nav";
 import PageHero from "@/components/PageHero";
 import ChairGreeting from "@/components/ChairGreeting";
 import LaunchPhoto from "@/components/LaunchPhoto";
@@ -186,7 +187,7 @@ export default function AboutPageEn() {
               <h3>Official Organization Information</h3>
               <ul>
                 <li>Official name: Korean Senior Life Campus (KSLC)</li>
-                <li>Address: 7342 Orangethorpe Ave, #B-109, Buena Park, CA 90621</li>
+                <li>Address: {siteInfo.en.address}</li>
                 <li>Phone: (657) 239-0226</li>
                 <li>Email: info@kslcampus.org</li>
                 <li>Service area: Orange County, California</li>

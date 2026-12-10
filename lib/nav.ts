@@ -2,6 +2,19 @@ export type Lang = "ko" | "en";
 
 export type NavItem = { label: string; href: string };
 
+const officeStreet = "7342 Orangethorpe Ave. #A-211";
+const officeLocality = "Buena Park, CA 90621";
+const address = `${officeStreet}, ${officeLocality}`;
+const mapAddress = encodeURIComponent(address);
+
+const office = {
+  address,
+  officeStreet,
+  officeLocality,
+  mapQuery: `https://www.google.com/maps/search/?api=1&query=${mapAddress}`,
+  mapEmbed: `https://www.google.com/maps?q=${mapAddress}&output=embed`,
+};
+
 export const siteInfo = {
   ko: {
     name: "Korean Senior Life Campus",
@@ -11,8 +24,7 @@ export const siteInfo = {
     phone: "(657) 239-0226",
     phoneHref: "tel:+16572390226",
     email: "info@kslcampus.org",
-    address: "7342 Orangethorpe Ave, #B-109, Buena Park, CA 90621",
-    mapQuery: "https://www.google.com/maps/search/?api=1&query=7342+Orangethorpe+Ave+%23B-109+Buena+Park+CA+90621",
+    ...office,
     domain: "kslcampus.org",
   },
   en: {
@@ -23,8 +35,7 @@ export const siteInfo = {
     phone: "(657) 239-0226",
     phoneHref: "tel:+16572390226",
     email: "info@kslcampus.org",
-    address: "7342 Orangethorpe Ave, #B-109, Buena Park, CA 90621",
-    mapQuery: "https://www.google.com/maps/search/?api=1&query=7342+Orangethorpe+Ave+%23B-109+Buena+Park+CA+90621",
+    ...office,
     domain: "kslcampus.org",
   },
 };
