@@ -154,6 +154,42 @@ export const eventItems = [
 
 export const newsItems: NewsItem[] = [
   {
+    slug: "joongang-travel-2026-12-08",
+    date: "2026-12-08",
+    dateLabel: L("2026년 12월 8일", "December 8, 2026"),
+    kind: L("언론 보도", "In the news"),
+    title: L("시니어 여행대학서 꿈 이루세요", "Make Your Travel Dreams Come True at Senior Travel College"),
+    lead: L("한인 시니어 삶터는 12월 17일(목) 오전 10시 부에나파크 엘러스 커뮤니티 센터 베테런스 홀(8150 Knott Ave.)에서 시니어 여행대학 설명회를 엽니다. 2027년 1월 5일 개강을 앞두고 교육 방향과 주요 여행 프로그램을 안내합니다. 문의 (714) 742-9064.", "KSLC will hold an information session at 10 a.m. on Thursday, December 17, at Veterans Hall in the Ehlers Community Center (8150 Knott Ave., Buena Park). The session will cover the curriculum and 2027 trips before classes begin January 5, 2027. Inquiries: (714) 742-9064."),
+    source: L("중앙일보 · 2026년 12월 8일", "The Korea Daily · December 8, 2026"),
+    clipping: {
+      src: "/press/joongang-travel-2026-12-08.jpg",
+      alt: L("2026년 12월 8일자 중앙일보 시니어 여행대학 기사 지면", "The Korea Daily clipping about Senior Travel College, December 8, 2026"),
+    },
+  },
+  {
+    slug: "hankook-travel-2026-12-07",
+    date: "2026-12-07",
+    dateLabel: L("2026년 12월 7일", "December 7, 2026"),
+    kind: L("언론 보도", "In the news"),
+    title: L("시니어 여행대학서 인생 2막의 꿈 펼친다", "Senior Travel College Opens a New Chapter"),
+    lead: L("시니어 여행대학은 여행지의 역사와 문화, 자연을 배우고 또래와 교류하는 프로그램입니다. 여행에 관심 있는 한인 시니어는 12월 17일(목) 오전 10시 부에나파크 베테런스 홀(8150 Knott Ave.)에서 열리는 설명회에서 2027년 일정을 살펴볼 수 있습니다. 2027년 1월 5일 개강. 문의 (714) 742-9064.", "Senior Travel College gives older adults an opportunity to learn about destinations and meet fellow travelers. Korean seniors interested in travel can preview the 2027 schedule at 10 a.m. on Thursday, December 17, at Veterans Hall (8150 Knott Ave., Buena Park). Classes begin January 5, 2027. Inquiries: (714) 742-9064."),
+    source: L("한국일보 A12 · 2026년 12월 7일", "The Korea Times A12 · December 7, 2026"),
+    clipping: {
+      src: "/press/hankook-travel-2026-12-07.jpg",
+      alt: L("2026년 12월 7일자 한국일보 A12 시니어 여행대학 기사 지면", "The Korea Times A12 clipping about Senior Travel College, December 7, 2026"),
+    },
+  },
+  {
+    slug: "joongang-lifeline-2026-11-30",
+    date: "2026-11-30",
+    dateLabel: L("2026년 11월 30일", "November 30, 2026"),
+    kind: L("언론 보도", "In the news"),
+    title: L("한인 시니어 삶터, 통신비 절약과 라이프라인 가입 지원", "KSLC Helps Residents Lower Phone Costs and Apply for Lifeline"),
+    lead: L("세이프링크 와이어리스의 오렌지카운티 라이프라인 공식 유통 파트너인 KSLC는 자격 확인, 서류 준비, 가입 신청을 한국어로 돕습니다. 자격을 갖춘 주민은 요금제에 따라 무료 휴대전화 또는 월 기본료가 없는 서비스를 이용할 수 있습니다. 신청 및 방문 장소 문의 (657) 239-0226.", "As SafeLink Wireless’s official Lifeline distribution partner in Orange County, KSLC offers Korean-language help with eligibility, documents, and enrollment. Depending on the plan, eligible residents may receive a free phone or service with no monthly base charge. For application help and office location, call (657) 239-0226."),
+    source: L("미주중앙일보 LA판 · 2026년 11월 30일", "The Korea Daily, Los Angeles · November 30, 2026"),
+    href: "https://www.koreadaily.com/article/20261130190025919",
+  },
+  {
     slug: "hankook-medi-cal-2026-11-23",
     date: "2026-11-23",
     dateLabel: L("2026년 11월 23일 보도 · 11월 19일 행사", "Published November 23, 2026 · Event: November 19"),
