@@ -59,7 +59,9 @@ export default function AboutPageEn() {
               <p className="purpose-lead">Vision</p>
               <p>An Orange County where every Korean older adult can access the support they need, have their choices respected, and live with dignity and belonging, free from barriers of language and complex systems.</p>
               <p className="purpose-lead">Mission</p>
-              <p>Korean Senior Life Campus listens to Korean older adults and their families in Orange County and provides Korean-language guidance and personalized resource navigation shaped by their needs and choices. We connect older adults with health, public benefits, housing, caregiving, and social participation resources, and follow through to help them access services—supporting dignity, self-determination, and connection to community.</p>
+              <p>Korean Senior Life Campus (KSLC) listens to and learns from Korean older adults and their families in Orange County, honoring their voices, experiences, and choices.</p>
+              <p>Guided by their needs and priorities, we provide Korean-language guidance and personalized resource navigation, helping older adults overcome barriers to health care, public benefits, housing, caregiving, and social participation.</p>
+              <p>Through trusted relationships and meaningful follow-through, we support older adults in aging with dignity, exercising self-determination, and remaining connected to their community.</p>
               <blockquote>Connecting health, building community, and leaving a legacy of hope for future generations.</blockquote>
             </div>
           </div>
