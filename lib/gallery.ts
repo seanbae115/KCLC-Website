@@ -1,5 +1,50 @@
 // 사진 추가: 앨범별로 사진 경로와 한국어·영어 설명을 함께 입력합니다.
 export const albums = [{
+  "id": "travel-orientation-2026-12-17",
+  "date": "2026-12-17",
+  "dateLabel": {
+    "ko": "12.17.26",
+    "en": "12.17.26"
+  },
+  "title": {
+    "ko": "KSLC 여행대학 Orientation",
+    "en": "KSLC Travel University Orientation"
+  },
+  "description": {
+    "ko": "KSLC 여행대학 오리엔테이션에 참석한 분들이 안내 자료를 살펴보고 함께 몸을 풀었습니다.",
+    "en": "Participants reviewed the KSLC Travel University handouts and stretched together."
+  },
+  "photos": [
+    {
+      "src": "/gallery/travel-orientation-2026-12-17/01.webp",
+      "alt": {
+        "ko": "앞쪽 화면에 체조 영상이 나오는 행사장 전경",
+        "en": "A view of the room with an exercise video on screen"
+      }
+    },
+    {
+      "src": "/gallery/travel-orientation-2026-12-17/02.webp",
+      "alt": {
+        "ko": "앞줄에서 안내 자료를 읽는 참석자들",
+        "en": "Participants reading handouts in the front row"
+      }
+    },
+    {
+      "src": "/gallery/travel-orientation-2026-12-17/03.webp",
+      "alt": {
+        "ko": "의자에 앉아 목을 뒤로 젖히며 스트레칭하는 참석자들",
+        "en": "Participants stretching their necks while seated"
+      }
+    },
+    {
+      "src": "/gallery/travel-orientation-2026-12-17/04.webp",
+      "alt": {
+        "ko": "옆에서 바라본 오리엔테이션 참석자들",
+        "en": "Side view of the group at orientation"
+      }
+    }
+  ]
+}, {
   "id": "ducks-flames-2026-11-15",
   "date": "2026-11-15",
   "dateLabel": {
