@@ -1,5 +1,78 @@
 // 사진 추가: 앨범별로 사진 경로와 한국어·영어 설명을 함께 입력합니다.
 export const albums = [{
+  "id": "office-thanksgiving-2026-12-17",
+  "date": "2026-12-17",
+  "dateLabel": {
+    "ko": "12.17.26",
+    "en": "12.17.26"
+  },
+  "title": {
+    "ko": "사무실 확장 이전 감사예배",
+    "en": "Service of Thanksgiving for KSLC’s Move to a Larger Office"
+  },
+  "description": {
+    "ko": "KSLC 전 임직원은 감사한인교회 김영길 원로목사님과 조이스 안 부에나팍 시의원님, 캘리포니아 신학대학교 학장님을 모시고 새 사무실에서 확장 이전 감사예배를 드렸습니다.",
+    "en": "All KSLC officers and staff gathered in their new office for a service of thanksgiving with Pastor Emeritus 김영길 of 감사한인교회, Buena Park City Council Member Joyce Ahn, and the dean of 캘리포니아 신학대학교."
+  },
+  "photos": [
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/01.webp",
+      "alt": {
+        "ko": "성경을 읽는 남성과 두 손을 모은 여성",
+        "en": "A man reading from the Bible beside a woman with her hands clasped"
+      }
+    },
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/02.webp",
+      "alt": {
+        "ko": "보라색 포장지에 싸인 꽃다발을 전하는 모습",
+        "en": "A bouquet wrapped in purple being presented"
+      }
+    },
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/03.webp",
+      "alt": {
+        "ko": "새 사무실에서 함께 찍은 임직원과 내빈의 기념사진",
+        "en": "KSLC staff and guests posing in the new office"
+      }
+    },
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/04.webp",
+      "alt": {
+        "ko": "카메라를 향해 활짝 웃는 감사예배 참석자들",
+        "en": "The group smiling for a second portrait"
+      }
+    },
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/05.webp",
+      "alt": {
+        "ko": "KSLC 셔츠를 입고 참석자들에게 이야기하는 진행자",
+        "en": "A speaker in a KSLC shirt addressing the group"
+      }
+    },
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/06.webp",
+      "alt": {
+        "ko": "사무실 뒤편에서 바라본 진행자와 참석자들",
+        "en": "View of the speaker and guests from the back of the office"
+      }
+    },
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/07.webp",
+      "alt": {
+        "ko": "손짓을 하며 말씀을 전하는 예배 인도자",
+        "en": "The service leader gesturing as he speaks"
+      }
+    },
+    {
+      "src": "/gallery/office-thanksgiving-2026-12-17/08.webp",
+      "alt": {
+        "ko": "두 손을 모은 인도자와 말씀을 듣는 참석자들",
+        "en": "The leader speaking with hands clasped as the group listens"
+      }
+    }
+  ]
+}, {
   "id": "travel-orientation-2026-12-17",
   "date": "2026-12-17",
   "dateLabel": {
