@@ -198,6 +198,79 @@ export const albums = [{
     }
   ]
 }, {
+  "id": "dana-point-retreat-2026-11-20",
+  "date": "2026-11-20",
+  "dateLabel": {
+    "ko": "11.20–21.26",
+    "en": "11.20–21.26"
+  },
+  "title": {
+    "ko": "KSLC Team Building Retreat",
+    "en": "KSLC Team Building Retreat"
+  },
+  "description": {
+    "ko": "2026년 11월 20일부터 21일까지 이틀간 Dana Point에서 KSLC 팀 빌딩 리트릿을 가졌습니다.",
+    "en": "The KSLC team gathered in Dana Point for a two-day retreat on November 20–21, 2026."
+  },
+  "photos": [
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/01.webp",
+      "alt": {
+        "ko": "바닷가에서 브이 표시를 하며 함께 찍은 단체 셀카",
+        "en": "Team members flashing peace signs in a group selfie by the beach"
+      }
+    },
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/02.webp",
+      "alt": {
+        "ko": "횡단보도를 향해 함께 걷는 참가자들",
+        "en": "Participants walking together toward a crosswalk"
+      }
+    },
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/03.webp",
+      "alt": {
+        "ko": "야자수 옆 벤치 두 곳에 나란히 앉은 참가자 여덟 명",
+        "en": "Eight participants seated on two benches near a palm tree"
+      }
+    },
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/04.webp",
+      "alt": {
+        "ko": "잔디밭 앞에 나란히 앉은 세 사람",
+        "en": "Three team members sitting together beside a lawn"
+      }
+    },
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/05.webp",
+      "alt": {
+        "ko": "야자수와 붉은 지붕의 건물이 늘어선 해안 산책로",
+        "en": "A coastal path lined with palms and red-roofed buildings"
+      }
+    },
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/06.webp",
+      "alt": {
+        "ko": "나뭇가지 사이로 보이는 해변과 언덕 위 마을",
+        "en": "A beach and hillside homes framed by tree branches"
+      }
+    },
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/07.webp",
+      "alt": {
+        "ko": "해안 바위 사이로 밀려오는 파도",
+        "en": "Waves breaking among rocks along the shore"
+      }
+    },
+    {
+      "src": "/gallery/dana-point-retreat-2026-11-20/08.webp",
+      "alt": {
+        "ko": "리트릿을 주최한 KSLC 임원진과 감사님들께 감사의 마음을 전하는 포스터",
+        "en": "A poster thanking KSLC officers and auditors for organizing the retreat"
+      }
+    }
+  ]
+}, {
   "id": "medi-cal-2026-11-19",
   "date": "2026-11-19",
   "dateLabel": {
