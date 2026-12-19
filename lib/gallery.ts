@@ -118,6 +118,86 @@ export const albums = [{
     }
   ]
 }, {
+  "id": "cypress-swap-meet-2026-12-12",
+  "date": "2026-12-12",
+  "dateLabel": {
+    "ko": "12.12.26",
+    "en": "12.12.26"
+  },
+  "title": {
+    "ko": "Cypress College Swap Meet 바자회",
+    "en": "KSLC Bazaar at the Cypress College Swap Meet"
+  },
+  "description": {
+    "ko": "12월 12일, KSLC는 Cypress College에서 열린 Swap Meet에서 바자회를 열었습니다.",
+    "en": "On December 12, KSLC held a bazaar at the Cypress College Swap Meet."
+  },
+  "photos": [
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/01.webp",
+      "alt": {
+        "ko": "초록색 천막 앞에서 물품을 둘러보는 방문객들",
+        "en": "Visitors browsing the tables by a green canopy"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/02.webp",
+      "alt": {
+        "ko": "긴 진열대 양쪽에서 옷을 고르는 사람들",
+        "en": "Shoppers choosing clothes on both sides of a long table"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/03.webp",
+      "alt": {
+        "ko": "신발 상자 주변에 모인 방문객들",
+        "en": "Shoppers gathered around boxes of shoes"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/04.webp",
+      "alt": {
+        "ko": "천막 앞에 펼쳐 놓은 상자 안을 살펴보는 모습",
+        "en": "Visitors looking through open boxes in front of the booth"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/05.webp",
+      "alt": {
+        "ko": "파란 장갑을 끼고 포장된 의류를 정리하는 모습",
+        "en": "A woman in blue gloves sorting packaged clothing"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/06.webp",
+      "alt": {
+        "ko": "흰 모자를 쓰고 신발과 의류를 정리하는 모습",
+        "en": "A man in a white cap arranging shoes and clothing"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/07.webp",
+      "alt": {
+        "ko": "주황빛 하늘 아래 판매 물품을 준비하는 두 사람",
+        "en": "Two people setting up the stall under an orange sky"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/08.webp",
+      "alt": {
+        "ko": "초록색 천막 아래에서 파란 옷을 들어 보이는 모습",
+        "en": "A woman holding up a blue garment under the canopy"
+      }
+    },
+    {
+      "src": "/gallery/cypress-swap-meet-2026-12-12/09.webp",
+      "alt": {
+        "ko": "분홍색 옷을 들고 부스 앞에서 함께 웃는 두 사람",
+        "en": "Two women smiling with a pink garment in front of the booth"
+      }
+    }
+  ]
+}, {
   "id": "medi-cal-2026-11-19",
   "date": "2026-11-19",
   "dateLabel": {
