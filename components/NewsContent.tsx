@@ -51,14 +51,25 @@ export default function NewsContent({ lang }: { lang: Lang }) {
       date: event.date,
       slug: event.slug,
       content: (
-        <article className="clipping">
+        <article id={event.slug} className="clipping">
           <div className="clipping-meta">
             <time className="download-tag" dateTime={event.date}>{event.dateLabel[lang]}</time>
             <h3>{event.title[lang]}</h3>
             <p>{event.lead[lang]}</p>
           </div>
           <figure className="clipping-figure">
-            <img src={event.photo.src} alt={event.photo.alt[lang]} width={event.photo.width} height={event.photo.height} loading="lazy" />
+            {"secondPhoto" in event && event.secondPhoto ? (
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 12 }}>
+                {[event.photo, event.secondPhoto].map((poster, index) => (
+                  <a key={poster.src} href={poster.src}>
+                    <img src={poster.src} alt={poster.alt[lang]} width={poster.width} height={poster.height} />
+                    {ko ? "포스터 " + (index + 1) + " 크게 보기" : "Enlarge poster " + (index + 1)}
+                  </a>
+                ))}
+              </div>
+            ) : (
+                          <img src={event.photo.src} alt={event.photo.alt[lang]} width={event.photo.width} height={event.photo.height} loading="lazy" />
+            )}
           </figure>
           {"body" in event && event.body && (
             <details style={{ gridColumn: "1 / -1", lineHeight: 1.8 }}>

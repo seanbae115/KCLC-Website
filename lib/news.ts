@@ -21,6 +21,40 @@ const L = (ko: string, en: string) => ({ ko, en });
 /** 행사 소식. 인명 영문 표기는 확인된 표기만 사용합니다. */
 export const eventItems = [
   {
+    "slug": "senior-travel-2027",
+    "date": "2026-12-19",
+    "dateLabel": {
+      "ko": "2026년 12월 19일 게시",
+      "en": "Posted December 19, 2026"
+    },
+    "title": {
+      "ko": "시니어 여행대학 수강생 모집 — 2027년 1월 5일 개강",
+      "en": "Senior Travel University Classes Begin January 5, 2027"
+    },
+    "lead": {
+      "ko": "미국의 국립공원과 주립공원, 숨은 명소를 함께 배우고 직접 찾아갑니다. 12월 17일 오리엔테이션을 마치고 1월 5일부터 매주 화요일 오전 10시부터 정오까지 수업합니다. 월 4회, 수강료는 월 50달러이며 선착순 50명을 모집합니다. 신청·문의 (657) 239-0226 또는 (714) 742-9064.",
+      "en": "Explore U.S. national parks, state parks and lesser-known destinations through classes and field trips. Following the December 17 orientation, classes begin January 5 and meet Tuesdays from 10 a.m. to noon. Tuition is $50 per month for four classes. Enrollment is limited to the first 50 people. To register, call (657) 239-0226 or (714) 742-9064."
+    },
+    "photo": {
+      "src": "/events/senior-travel-2027-1.webp",
+      "width": 3300,
+      "height": 5100,
+      "alt": {
+        "ko": "시니어 여행대학 수강생 모집 포스터 — 같이 배우고, 같이 떠나요!",
+        "en": "Senior Travel University enrollment poster — Learn and travel together!"
+      }
+    },
+    "secondPhoto": {
+      "src": "/events/senior-travel-2027-2.webp",
+      "width": 3300,
+      "height": 5100,
+      "alt": {
+        "ko": "시니어 여행대학 오리엔테이션과 분기별 수업 일정 안내 포스터",
+        "en": "Senior Travel University orientation and quarterly class schedule"
+      }
+    }
+  },
+  {
     slug: "laguna-beach-retreat-thanks",
     date: "2026-11-23",
     dateLabel: L("2026년 11월 23일 게시", "Posted November 23, 2026"),
