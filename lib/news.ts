@@ -55,6 +55,103 @@ export const eventItems = [
     }
   },
   {
+    "slug": "travel-orientation-2026-12-17",
+    "date": "2026-12-17",
+    "dateLabel": {
+      "ko": "보도자료 | 2026년 12월 17일",
+      "en": "Press Release | December 17, 2026"
+    },
+    "title": {
+      "ko": "KSLC 시니어 여행대학 오리엔테이션 많은 관심 속에 개최",
+      "en": "More Than 60 Seniors Attend KSLC’s Senior Travel University Orientation"
+    },
+    "lead": {
+      "ko": "한인 시니어 60여 명이 부에나팍 시니어센터 베테랑스 홀에서 열린 오리엔테이션에 참석했습니다. 첫 수업은 2027년 1월 5일 오전 10시 같은 장소에서 시작합니다.",
+      "en": "Classes begin January 5, 2027, at 10 a.m. in Veterans Hall at the Buena Park Senior Center, where the orientation took place."
+    },
+    "photo": {
+      "src": "/news/travel-orientation-2026-12-17/1.webp",
+      "width": 1920,
+      "height": 1081,
+      "alt": {
+        "ko": "베테랑스 홀에서 영상을 시청하는 오리엔테이션 참석자들",
+        "en": "Orientation attendees watching a video in Veterans Hall"
+      }
+    },
+    "secondPhoto": {
+      "src": "/news/travel-orientation-2026-12-17/2.webp",
+      "width": 1920,
+      "height": 1081,
+      "alt": {
+        "ko": "여행대학 안내 자료를 살펴보는 참석자들",
+        "en": "Attendees reading Senior Travel University handouts"
+      }
+    },
+    "mediaType": "photo",
+    "body": [
+      {
+        "ko": "한인 시니어 삶터(Korean Senior Life Campus, 이하 KSLC)가 17일 부에나팍 시니어센터 베테랑스 홀에서 개최한 시니어 여행대학 오리엔테이션이 60명이 넘는 한인 시니어들이 참석한 가운데 많은 관심 속에 마쳤다.",
+        "en": "More than 60 Korean seniors attended the Senior Travel University orientation hosted by Korean Senior Life Campus (KSLC) on December 17 at Veterans Hall in the Buena Park Senior Center."
+      },
+      {
+        "ko": "이날 참석한 시니어들은 여행대학의 설립 취지와 교육 내용, 향후 운영 방향에 대한 설명을 진지하게 경청하며 높은 관심과 기대를 나타냈다.",
+        "en": "Attendees listened closely as organizers explained why KSLC founded the program, what students will learn and how classes will run."
+      },
+      {
+        "ko": "KSLC 시니어 여행대학은 단순히 관광지를 방문하는 여행 프로그램을 넘어, 여행지의 역사와 문화, 자연을 사전에 배우고 이해하며 새로운 경험을 통해 삶의 활력을 되찾도록 돕는 시니어 맞춤형 평생교육 프로그램이다.",
+        "en": "Senior Travel University is a lifelong learning program designed for older adults. Before visiting each destination, students explore its history, culture and natural environment. New experiences along the way can bring fresh energy to everyday life."
+      },
+      {
+        "ko": "특히 여행을 매개로 시니어들이 새로운 배움의 즐거움을 발견하고, 서로 교류하며, 건강하고 활기찬 노년의 삶을 만들어 가는 데 목적을 두고 있다.",
+        "en": "Through travel, the program aims to help seniors rediscover the joy of learning, meet one another and stay active and healthy."
+      },
+      {
+        "ko": "이번 오리엔테이션에 나타난 높은 관심과 참여는 한인 시니어들의 평생교육과 여가 활동, 사회적 교류에 대한 수요가 크다는 것을 보여주었다.",
+        "en": "The turnout reflected strong demand among Korean seniors for lifelong learning, recreation and opportunities to connect."
+      },
+      {
+        "ko": "KSLC는 이번 오리엔테이션을 시작으로 2027년 1월 5일 화요일 오전 10시, 같은 장소에서 시니어 여행대학을 정식 개강하며, 매주 화요일 오전 10시부터 정오까지 정기적으로 수업을 진행할 예정이다.",
+        "en": "Classes will begin at the same location on Tuesday, January 5, 2027, at 10 a.m. and will meet every Tuesday from 10 a.m. to noon."
+      },
+      {
+        "ko": "한편, KSLC는 한인 시니어들을 위한 복지 서비스 안내와 연계, 예방건강 및 평생교육 사업을 통해 지역사회 어르신들의 건강하고 행복한 노후를 지원하고 있다.",
+        "en": "KSLC supports older adults in the Korean community by connecting them with social services and offering preventive health and lifelong learning programs."
+      },
+      {
+        "ko": "시니어 여행대학 개강 안내",
+        "en": "Senior Travel University class information"
+      },
+      {
+        "ko": "개강일: 2027년 1월 5일(화) 오전 10시",
+        "en": "First class: Tuesday, January 5, 2027, at 10 a.m."
+      },
+      {
+        "ko": "수업시간: 매주 화요일 오전 10시~정오",
+        "en": "Schedule: Tuesdays, 10 a.m. to noon"
+      },
+      {
+        "ko": "장소: 부에나팍 시니어센터 베테랑스 홀",
+        "en": "Location: Veterans Hall, Buena Park Senior Center"
+      },
+      {
+        "ko": "주소: 8150 Knott Ave., Buena Park, CA 90620",
+        "en": "Address: 8150 Knott Ave., Buena Park, CA 90620"
+      },
+      {
+        "ko": "등록 및 문의: 한인 시니어 삶터(KSLC)",
+        "en": "Registration and inquiries: Korean Senior Life Campus (KSLC)"
+      },
+      {
+        "ko": "대표전화: (657) 239-0226",
+        "en": "Phone: (657) 239-0226"
+      },
+      {
+        "ko": "웹사이트: www.kslcampus.org",
+        "en": "Website: www.kslcampus.org"
+      }
+    ]
+  },
+  {
     slug: "laguna-beach-retreat-thanks",
     date: "2026-11-23",
     dateLabel: L("2026년 11월 23일 게시", "Posted November 23, 2026"),

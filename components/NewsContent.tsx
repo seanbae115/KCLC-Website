@@ -63,7 +63,9 @@ export default function NewsContent({ lang }: { lang: Lang }) {
                 {[event.photo, event.secondPhoto].map((poster, index) => (
                   <a key={poster.src} href={poster.src}>
                     <img src={poster.src} alt={poster.alt[lang]} width={poster.width} height={poster.height} />
-                    {ko ? "포스터 " + (index + 1) + " 크게 보기" : "Enlarge poster " + (index + 1)}
+                    {"mediaType" in event && event.mediaType === "photo"
+                      ? (ko ? "사진 " + (index + 1) + " 크게 보기" : "Enlarge photo " + (index + 1))
+                      : (ko ? "포스터 " + (index + 1) + " 크게 보기" : "Enlarge poster " + (index + 1))}
                   </a>
                 ))}
               </div>
