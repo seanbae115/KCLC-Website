@@ -118,6 +118,65 @@ export const albums = [{
     }
   ]
 }, {
+  "id": "medi-cal-2026-11-19",
+  "date": "2026-11-19",
+  "dateLabel": {
+    "ko": "2026년 11월 19일(목) 오전 11시",
+    "en": "Thursday, November 19, 2026 at 11 a.m."
+  },
+  "title": {
+    "ko": "한국어 메디칼 갱신 설명회",
+    "en": "Korean-Language Medi-Cal Renewal Seminar"
+  },
+  "description": {
+    "ko": "한인 시니어 삶터(KSLC)는 CalOptima Health의 후원으로 부에나팍 시 시니어센터에서 한국어 메디칼 갱신 설명회를 열었습니다.",
+    "en": "Korean Senior Life Campus (KSLC) held a Korean-language Medi-Cal renewal seminar at the Buena Park Senior Activity Center with sponsorship from CalOptima Health."
+  },
+  "photos": [
+    {
+      "src": "/gallery/medi-cal-2026-11-19/01.webp",
+      "alt": {
+        "ko": "KSLC의 지역사회 안내 서비스를 소개하는 발표자와 참석자들",
+        "en": "A speaker introducing KSLC’s community navigation services"
+      }
+    },
+    {
+      "src": "/gallery/medi-cal-2026-11-19/02.webp",
+      "alt": {
+        "ko": "메디칼 갱신 설명회 제목이 화면에 보이는 행사장 전경",
+        "en": "A wide view of the room with the Medi-Cal renewal title slide"
+      }
+    },
+    {
+      "src": "/gallery/medi-cal-2026-11-19/03.webp",
+      "alt": {
+        "ko": "자료를 들고 메디칼 갱신 준비에 대해 설명하는 발표자",
+        "en": "A presenter holding a handout while discussing renewal preparations"
+      }
+    },
+    {
+      "src": "/gallery/medi-cal-2026-11-19/04.webp",
+      "alt": {
+        "ko": "한인 시니어가 서비스를 이용할 때 겪는 어려움을 다룬 발표 화면",
+        "en": "A slide about barriers Korean seniors face when accessing services"
+      }
+    },
+    {
+      "src": "/gallery/medi-cal-2026-11-19/05.webp",
+      "alt": {
+        "ko": "참석자들을 향해 설명하는 발표자와 자료를 든 진행자",
+        "en": "A speaker addressing the audience beside a facilitator holding notes"
+      }
+    },
+    {
+      "src": "/gallery/medi-cal-2026-11-19/06.webp",
+      "alt": {
+        "ko": "발표자들과 함께 화면을 살펴보는 참석자들",
+        "en": "Attendees following the projected slide with the speakers"
+      }
+    }
+  ]
+}, {
   "id": "ducks-flames-2026-11-15",
   "date": "2026-11-15",
   "dateLabel": {
