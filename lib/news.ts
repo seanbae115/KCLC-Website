@@ -161,7 +161,7 @@ export const eventItems = [
       "Thank you to the KSLC officers and auditors who organized the Laguna Beach retreat. We’re sharing a group photo from our time together.",
     ),
     photo: {
-      src: "/events/laguna-beach-retreat-thanks.webp",
+      src: "/events/laguna-beach-retreat-thanks.png",
       width: 1122,
       height: 1402,
       alt: L("라구나비치 구조대 타워 앞 단체사진과 KSLC 임원진 및 감사님들께 전하는 감사 메시지", "A group photo in front of the Laguna Beach lifeguard tower with a thank-you message to KSLC officers and auditors"),
