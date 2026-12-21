@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 
 const downloads = [
   {
-    tag: "PDF · 국문",
-    title: "KSLC 브로슈어 (국문)",
+    tag: "PDF · 한국어",
+    title: "KSLC 브로슈어 (한국어)",
     desc: "KSLC의 비전과 Navigation Center 서비스를 한 장으로 정리한 소개 브로슈어입니다.",
     href: "/downloads/KSLC_Brochure_Korean.pdf",
   },
@@ -22,8 +22,8 @@ const downloads = [
     href: "/downloads/KSLC_Brochure_English.pdf",
   },
   {
-    tag: "PPT · 국문",
-    title: "서비스 이용자를 위한 Presentation (국문)",
+    tag: "PPT · 한국어",
+    title: "서비스 이용자를 위한 Presentation (한국어)",
     desc: "KSLC 서비스를 처음 접하시는 분을 위한 공식 발표자료입니다.",
     href: "/downloads/KSLC_Presentation_Korean.pptx",
   },
